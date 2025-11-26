@@ -1,1 +1,1 @@
-Conflict from MAIN branch
+Conflict from CONFLICT-BRANCH
