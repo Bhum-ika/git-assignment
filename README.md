@@ -1,1 +1,3 @@
-Master edited again line
+
+
+This line is resolved after merging both branches
