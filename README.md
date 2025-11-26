@@ -1,1 +1,1 @@
-This line is from CONFLICT branch
+Master edited again line
